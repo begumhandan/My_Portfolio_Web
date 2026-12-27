@@ -5,9 +5,9 @@ import { siteConfig } from "@/data/site";
 import { Providers } from "./providers";
 import "./globals.css";
 
-const title = "Begüm Handan Demir — Full-Stack, Mobil & AI Yazılım Mühendisi";
+const title = "Begüm Handan Demir — Yapay Zeka, LLM Güvenliği & Full-Stack";
 const description =
-  "Samsun Üniversitesi Yazılım Mühendisliği son sınıf öğrencisi. Ölçeklenebilir web/mobil uygulamalar, RAG mimarileri ve bilgisayarlı görü sistemleri geliştiriyorum.";
+  "Samsun Üniversitesi Yazılım Mühendisliği son sınıf öğrencisi. Yapay zeka, LLM güvenliği ve full-stack geliştirme üzerine çalışıyorum.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -24,9 +24,9 @@ export const metadata: Metadata = {
     "Yazılım Mühendisi",
     "Software Engineer",
     "Full-Stack",
-    "React Native",
+    "LLM Security",
     "Next.js",
-    "RAG",
+    "MCP",
     "Computer Vision",
     "YOLO",
     "Portfolio",

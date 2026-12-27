@@ -184,7 +184,7 @@ function drawFront(ctx: CanvasRenderingContext2D, photo: HTMLImageElement) {
   ctx.fillStyle = "#71717a";
   ctx.font = `500 17px ${fonts.mono}`;
   setTracking(ctx, 3);
-  ctx.fillText("FULL-STACK · MOBILE · AI", W / 2, 838);
+  ctx.fillText("AI · SECURITY · FULL-STACK", W / 2, 838);
   setTracking(ctx, 0);
 
   // Signature
@@ -225,7 +225,7 @@ function drawBack(ctx: CanvasRenderingContext2D) {
   ctx.fillStyle = "#71717a";
   ctx.font = `500 18px ${fonts.mono}`;
   setTracking(ctx, 4);
-  ctx.fillText("FULL-STACK · MOBILE · AI", W / 2, H / 2 + 70);
+  ctx.fillText("AI · SECURITY · FULL-STACK", W / 2, H / 2 + 70);
   setTracking(ctx, 0);
   drawBorder(ctx);
   ctx.restore();

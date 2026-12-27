@@ -24,9 +24,7 @@ export default function OpengraphImage() {
       <div style={{ fontSize: 36, fontWeight: 700, letterSpacing: -1 }}>{siteConfig.logo}</div>
       <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
         <div style={{ fontSize: 76, fontWeight: 700, letterSpacing: -3 }}>{siteConfig.name}</div>
-        <div style={{ fontSize: 34, color: "#a1a1aa" }}>
-          Full-Stack · Mobile · AI Software Engineer
-        </div>
+        <div style={{ fontSize: 34, color: "#a1a1aa" }}>AI · LLM Security · Full-Stack</div>
       </div>
       <div
         style={{

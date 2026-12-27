@@ -1,6 +1,6 @@
 "use client";
 
-import { Brain, CodeXml, Server } from "lucide-react";
+import { Brain, CodeXml, Server, ShieldCheck } from "lucide-react";
 import { skillGroups, type SkillIcon } from "@/data/skills";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { cn } from "@/lib/utils";
@@ -31,6 +31,12 @@ const iconConfig: Record<
     glow: "16 185 129",
     pill: "hover:border-accent-green/50 hover:bg-accent-green/10",
   },
+  security: {
+    icon: ShieldCheck,
+    tint: "from-amber-400/20 to-amber-400/5 text-amber-200",
+    glow: "251 191 36",
+    pill: "hover:border-amber-400/50 hover:bg-amber-400/10",
+  },
 };
 
 export function Skills() {
@@ -47,14 +53,12 @@ export function Skills() {
           description={t.skills.description}
         />
 
-        <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid gap-5 md:grid-cols-2">
           {skillGroups.map((group, i) => {
             const { icon: Icon, tint, glow, pill } = iconConfig[group.icon];
             // On tablet the odd last card spans both columns so the bento stays balanced.
             const spanLast =
-              skillGroups.length % 2 === 1 && i === skillGroups.length - 1
-                ? "md:col-span-2 lg:col-span-1"
-                : "";
+              skillGroups.length % 2 === 1 && i === skillGroups.length - 1 ? "md:col-span-2" : "";
             return (
               <Reveal key={group.id} delay={i * 0.08} className={cn("h-full", spanLast)}>
                 <SpotlightCard glow={glow} className="h-full p-6 sm:p-7">

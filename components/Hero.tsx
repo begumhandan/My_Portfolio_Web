@@ -184,6 +184,14 @@ export function Hero() {
               <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
             </a>
             <a
+              href={siteConfig.portfolioPath}
+              download={siteConfig.portfolioFileName}
+              className={buttonStyles("secondary")}
+            >
+              <Download className="size-4" />
+              {t.hero.ctaPortfolio}
+            </a>
+            <a
               href={siteConfig.cvPath}
               download={siteConfig.cvFileName}
               className={buttonStyles("secondary")}
@@ -191,7 +199,7 @@ export function Hero() {
               <Download className="size-4" />
               {t.hero.ctaCv}
             </a>
-            <div className="flex items-center gap-3 sm:ml-2">
+            <div className="flex items-center gap-3">
               <a
                 href={siteConfig.socials.github}
                 target="_blank"

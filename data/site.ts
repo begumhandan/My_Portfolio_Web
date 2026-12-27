@@ -7,7 +7,9 @@ export const siteConfig = {
   // Deployed domain — used for SEO canonical and Open Graph URLs.
   url: "https://my-portfolio-web-nine-beta.vercel.app",
   email: "begumhandandemir@gmail.com",
-  // CV lives at /public/cv/Begum-Handan-Demir-CV.pdf — `cvFileName` is the name it downloads as.
+  // PDFs live in /public/cv — the `FileName` values are the names they download as.
+  portfolioPath: "/cv/Begum-Handan-Demir-Portfolyo.pdf",
+  portfolioFileName: "Begum-Handan-Demir-Portfolyo.pdf",
   cvPath: "/cv/Begum-Handan-Demir-CV.pdf",
   cvFileName: "Begum-Handan-Demir-CV.pdf",
   photo: "/images/begum.jpg",

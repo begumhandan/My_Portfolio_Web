@@ -1,6 +1,6 @@
 "use client";
 
-import { Briefcase, FlaskConical, Trophy } from "lucide-react";
+import { Briefcase, FlaskConical, ShieldCheck, Trophy } from "lucide-react";
 import { experience, type ExperienceKind } from "@/data/experience";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { cn } from "@/lib/utils";
@@ -26,6 +26,11 @@ const kindStyles: Record<ExperienceKind, { icon: typeof Briefcase; accent: strin
       icon: FlaskConical,
       accent: "text-amber-300 border-amber-400/30 bg-amber-400/10",
       glow: "251 191 36",
+    },
+    training: {
+      icon: ShieldCheck,
+      accent: "text-sky-300 border-sky-400/30 bg-sky-400/10",
+      glow: "56 189 248",
     },
   };
 

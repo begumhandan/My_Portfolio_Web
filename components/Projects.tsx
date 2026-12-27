@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { AnimatePresence, LayoutGroup, motion } from "framer-motion";
-import { ArrowUpRight, Brain, CodeXml, FolderOpen, Smartphone } from "lucide-react";
+import { ArrowUpRight, Brain, CodeXml, FolderOpen, ShieldCheck, Smartphone } from "lucide-react";
 import {
   projectFilters,
   projects,
@@ -21,6 +21,7 @@ import { TechBadge } from "./ui/TechBadge";
 
 const categoryIcon: Record<ProjectCategory, typeof Brain> = {
   ai: Brain,
+  security: ShieldCheck,
   mobile: Smartphone,
   fullstack: CodeXml,
 };

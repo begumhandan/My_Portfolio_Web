@@ -1,7 +1,7 @@
 import type { Localized, MaybeLocalized } from "@/lib/i18n/config";
 
 /** Icon keys are mapped to Lucide icons inside components/Skills.tsx. */
-export type SkillIcon = "frontend" | "backend" | "ai";
+export type SkillIcon = "frontend" | "backend" | "ai" | "security";
 
 export interface SkillGroup {
   id: string;
@@ -31,9 +31,11 @@ export const skillGroups: SkillGroup[] = [
       en: "Scalable APIs and solid data layers.",
     },
     items: [
+      "Java",
       "Node.js",
       "Express.js",
       "Spring Boot",
+      "Ruby on Rails",
       "Python",
       "Flask",
       "Drizzle ORM",
@@ -54,9 +56,31 @@ export const skillGroups: SkillGroup[] = [
       { tr: "RAG Mimarileri", en: "RAG Architectures" },
       "Google Gemini API",
       "Groq API",
+      "MCP",
       "YOLOv8/v11",
       "Deep Learning (EfficientNet)",
       "Gradio",
+    ],
+  },
+  {
+    id: "security",
+    icon: "security",
+    title: { tr: "Güvenlik & Araçlar", en: "Security & Tooling" },
+    description: {
+      tr: "LLM güvenliği, temel sızma testi araçları ve DevOps.",
+      en: "LLM security, foundational pentest tools and DevOps.",
+    },
+    items: [
+      { tr: "LLM Güvenliği", en: "LLM Security" },
+      { tr: "Veri Maskeleme", en: "Data Masking" },
+      "JWT",
+      "Nmap",
+      "Metasploit",
+      "Kali Linux",
+      "Docker",
+      "Jenkins",
+      "Git",
+      "Jira",
     ],
   },
 ];
