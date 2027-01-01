@@ -18,6 +18,8 @@ export interface Project {
   github?: string;
   /** Live demo URL. Leave undefined to hide the "Live Demo" link. */
   demo?: string;
+  /** Demo video URL. Shown as "Demo Videosu" / "Demo Video". */
+  video?: string;
   /** Featured projects span the full grid width on tablet & desktop. */
   featured?: boolean;
 }
@@ -42,7 +44,7 @@ export const projects: Project[] = [
     },
     tags: ["JavaScript", "React", "Tailwind CSS", "Supabase", "MCP", "Chrome Extension"],
     categories: ["ai", "security"],
-    demo: "https://context-shield-nine.vercel.app",
+    video: "https://youtu.be/AEqTkjByKVY",
     featured: true,
   },
   {

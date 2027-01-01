@@ -92,7 +92,7 @@ function ProjectCard({ project }: { project: Project }) {
           ))}
         </ul>
 
-        {(project.github || project.demo) && (
+        {(project.github || project.demo || project.video) && (
           <div className="mt-auto flex items-center gap-5 pt-7 text-sm">
             {project.github && (
               <a
@@ -114,6 +114,17 @@ function ProjectCard({ project }: { project: Project }) {
                 className="group/link inline-flex items-center gap-1 text-zinc-300 transition-colors hover:text-white"
               >
                 {t.projects.demo}
+                <ArrowUpRight className="size-4 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
+              </a>
+            )}
+            {project.video && (
+              <a
+                href={project.video}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group/link inline-flex items-center gap-1 text-zinc-300 transition-colors hover:text-white"
+              >
+                {t.projects.video}
                 <ArrowUpRight className="size-4 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
               </a>
             )}
