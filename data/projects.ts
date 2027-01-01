@@ -58,7 +58,6 @@ export const projects: Project[] = [
     tags: ["Ruby on Rails 8", "PostgreSQL", "Groq API", "REST API", "CI"],
     categories: ["fullstack", "security", "ai"],
     github: "https://github.com/begumhandan/slaclock",
-    demo: "https://slaclock.onrender.com",
   },
   {
     id: "dentist-appointment",
